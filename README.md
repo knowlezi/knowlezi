@@ -8,6 +8,6 @@
 
 <div align="center">
 
-[madeby.knowlezi.dev](https://madeby.knowlezi.dev) · [Writing](https://madeby.knowlezi.dev/writing) · [hello@knowlezi.dev](mailto:hello@knowlezi.dev) · [@knowlezi](https://x.com/knowlezi)
+[madeby.knowlezi.dev](https://madeby.knowlezi.dev) · [hello@knowlezi.dev](mailto:hello@knowlezi.dev) · [@knowlezi](https://x.com/knowlezi)
 
 </div>
